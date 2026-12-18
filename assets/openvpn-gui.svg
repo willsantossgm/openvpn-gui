@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="25.5" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Shield -->
+  <path d="M64 22 L98 35 V61 C98 84 82 100 64 107 C46 100 30 84 30 61 V35 Z" fill="url(#shield)"/>
+
+  <!-- Inner subtle highlight -->
+  <path d="M64 27 L93 38 V61 C93 80.5 79.5 94.5 64 101 C48.5 94.5 35 80.5 35 61 V38 Z" fill="none" stroke="#bae6fd" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Keyhole / Lock -->
+  <path d="M54 56 V49 C54 43.5 58.5 39 64 39 C69.5 39 74 43.5 74 49 V56" fill="none" stroke="url(#accent)" stroke-width="5.5" stroke-linecap="round"/>
+  <rect x="48" y="55" width="32" height="24" rx="6" fill="url(#accent)"/>
+  <circle cx="64" cy="65" r="3.5" fill="#1e293b"/>
+  <rect x="62.5" y="66" width="3" height="7" rx="1.5" fill="#1e293b"/>
+</svg>
